@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+
+logs/
+results/
+
+cpp/build*/
+Testing/
+
+# 本地静态导出物可能滞后于Markdown项目书，不进入源码提交。
+/Autonomous Driving Simulation Toolchain Project.pdf
+
+# 本地开发记录与求职材料不进入公开源码仓库。
+/docs/project_plan.md
+/docs/problem_record.md
+/docs/interview_guide.md
+/docs/environment.md
+/docs/architecture_and_demo.md
+/docs/张俊豪_个人简历_文字版.md
+/docs/当前岗位项目定制版.md
+/docs/简历项目原始资料库.md

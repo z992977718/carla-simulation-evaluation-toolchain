@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "task_id": "invalid-config-isolation",
+      "config_path": "configs/does_not_exist.json",
+      "timeout_seconds": 30,
+      "max_retries": 1
+    },
+    {
+      "task_id": "basic-scenario",
+      "config_path": "configs/basic_scenario.json",
+      "timeout_seconds": 120,
+      "max_retries": 0
+    }
+  ]
+}

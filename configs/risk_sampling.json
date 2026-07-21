@@ -1,0 +1,15 @@
+{
+  "dataset_id": "emergency-brake-small-v4",
+  "sample_count": 24,
+  "sampler_seed": 20260720,
+  "base_config_path": "configs/scenario_emergency_brake.json",
+  "ego_speed_kmh": [25.0, 50.0],
+  "lead_speed_kmh": [10.0, 35.0],
+  "lead_gap_m": [7.0, 40.0],
+  "brake_trigger_time_s": [1.0, 5.0],
+  "brake_intensity": [0.5, 1.0],
+  "ego_collision_avoidance_enabled": true,
+  "simulation_seed_minimum": 13000,
+  "weather_preset": "Town01-default",
+  "road_friction": 1.0
+}

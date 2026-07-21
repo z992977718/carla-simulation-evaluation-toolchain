@@ -1,0 +1,16 @@
+{
+  "batch_id": "d12-core-scenes",
+  "config_directory": "configs",
+  "config_pattern": "scenario_*.json",
+  "random_seeds": [42, 43],
+  "timeout_seconds": 120,
+  "max_retries": 0,
+  "extra_tasks": [
+    {
+      "task_id": "invalid-config-isolation",
+      "config_path": "configs/does_not_exist.json",
+      "timeout_seconds": 30,
+      "max_retries": 0
+    }
+  ]
+}
