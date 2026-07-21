@@ -15,7 +15,15 @@
 - **风险建模：** 基于真实 CARLA 急刹样本训练 Random Forest 和 PyTorch MLP，导出动态 batch ONNX，并测试 CPU/CUDA 推理。
 - **分析工具：** 提供带参数契约、人工确认和调用审计的工具编排，用于读取运行证据、比较结果、定位已知问题和生成报告。
 
-详细模块关系见 [系统架构](docs/architecture.md)。
+详细模块关系见 [系统架构](docs/architecture.md)，真实场景图表与结果摘要见 [运行效果与评测结果](docs/showcase.md)。
+
+## 运行效果
+
+以下图表来自 Town01 前车急刹场景的真实运行数据。场景完成 400 个同步 tick，记录 0 次碰撞，最小距离 5.490 m，最小 TTC 和 THW 均为 1.978 s；Actor 清理和仿真设置恢复检查均通过。
+
+![前车急刹场景自车速度](docs/assets/emergency_brake_speed.svg)
+
+![前车急刹场景自车轨迹](docs/assets/emergency_brake_trajectory.svg)
 
 ## 项目结构
 
@@ -228,4 +236,3 @@ $env:PYTHONPATH="src"
 - 未修改 CARLA/Unreal 仿真引擎源码；
 - 未接入真实大语言模型、向量数据库、ROS 或 Apollo；
 - 未完成实车闭环验证。
-
